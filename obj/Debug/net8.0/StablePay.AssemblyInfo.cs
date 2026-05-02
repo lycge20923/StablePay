@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StablePay")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc3a1bc2092f2503511d7cb235061bd851c1a180")]
 [assembly: System.Reflection.AssemblyProductAttribute("StablePay")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StablePay")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
